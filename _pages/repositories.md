@@ -1,7 +1,7 @@
 ---
 permalink: /repositories/
 title: "Repositories"
-author_profile: true
+layout: home
 ---
 
 A selection of my favorite projects. Everything else lives at [github.com/KHOUTAIBI](https://github.com/KHOUTAIBI).
@@ -10,7 +10,7 @@ A selection of my favorite projects. Everything else lives at [github.com/KHOUTA
 
   <div class="repo-card">
     <div class="repo-media">
-      <img src="/images/repos/diffusion-policy-kitchen.gif" alt="Diffusion Policy agent solving the FrankaKitchen task" loading="lazy" />
+      <img src="/images/repos/diffusion-policy-kitchen.gif" alt="Diffusion Policy agent solving the FrankaKitchen task" />
     </div>
     <div class="repo-body">
       <h3 class="repo-title"><a href="https://github.com/KHOUTAIBI/DiffusionPolicy">DiffusionPolicy</a></h3>
@@ -27,7 +27,7 @@ A selection of my favorite projects. Everything else lives at [github.com/KHOUTA
 
   <div class="repo-card">
     <div class="repo-media">
-      <img src="/images/repos/generative-image-modeling.jpg" alt="Inpainting trajectories: masked face images restored through guided denoising" loading="lazy" />
+      <img src="/images/repos/generative-image-modeling.jpg" alt="Inpainting trajectories: masked face images restored through guided denoising" />
     </div>
     <div class="repo-body">
       <h3 class="repo-title"><a href="https://github.com/KHOUTAIBI/GenerativeImageModeling">GenerativeImageModeling</a></h3>
@@ -45,7 +45,7 @@ A selection of my favorite projects. Everything else lives at [github.com/KHOUTA
 
   <div class="repo-card">
     <div class="repo-media">
-      <img src="/images/repos/flash-attention.png" alt="FlashAttention tiling diagram" loading="lazy" />
+      <img src="/images/repos/flash-attention.png" alt="FlashAttention tiling diagram" />
     </div>
     <div class="repo-body">
       <h3 class="repo-title"><a href="https://github.com/KHOUTAIBI/gpu_llm_flash-attention">gpu_llm_flash-attention</a></h3>
@@ -63,7 +63,7 @@ A selection of my favorite projects. Everything else lives at [github.com/KHOUTA
 
   <div class="repo-card">
     <div class="repo-media">
-      <img src="/images/repos/kv-cache-lora.svg" alt="KV cache and LoRA schematic" loading="lazy" />
+      <img src="/images/repos/kv-cache-lora.svg" alt="KV cache and LoRA schematic" />
     </div>
     <div class="repo-body">
       <h3 class="repo-title"><a href="https://github.com/KHOUTAIBI/LLM-kv-cache-LoRA-efficiency">LLM-kv-cache-LoRA-efficiency</a></h3>
@@ -80,7 +80,7 @@ A selection of my favorite projects. Everything else lives at [github.com/KHOUTA
 
   <div class="repo-card">
     <div class="repo-media">
-      <img src="/images/repos/fsm-decoding.svg" alt="FSM-constrained decoding schematic" loading="lazy" />
+      <img src="/images/repos/fsm-decoding.svg" alt="FSM-constrained decoding schematic" />
     </div>
     <div class="repo-body">
       <h3 class="repo-title"><a href="https://github.com/KHOUTAIBI/controlled-LLM-generation">controlled-LLM-generation</a></h3>
@@ -98,7 +98,7 @@ A selection of my favorite projects. Everything else lives at [github.com/KHOUTA
 
   <div class="repo-card">
     <div class="repo-media">
-      <img src="/images/repos/agentic-zork.jpg" alt="Zork gameplay on a CRT terminal: West of House, opening the mailbox, and the Welcome to Zork message" loading="lazy" />
+      <img src="/images/repos/agentic-zork.jpg" alt="Zork gameplay on a CRT terminal: West of House, opening the mailbox, and the Welcome to Zork message" />
     </div>
     <div class="repo-body">
       <h3 class="repo-title"><a href="https://huggingface.co/spaces/LLM-course/Agentic-zork">Agentic Zork</a></h3>
@@ -118,96 +118,3 @@ A selection of my favorite projects. Everything else lives at [github.com/KHOUTA
 
 </div>
 
-<style>
-  .repo-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.3rem;
-    margin-top: 1.2rem;
-  }
-  @media (max-width: 900px) {
-    .repo-grid {
-      grid-template-columns: 1fr;
-    }
-  }
-  .repo-card {
-    display: flex;
-    flex-direction: column;
-    border: 1px solid rgba(128, 128, 128, 0.35);
-    border-radius: 10px;
-    overflow: hidden;
-  }
-  .repo-media {
-    background: #fff;
-    height: 165px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-bottom: 1px solid rgba(128, 128, 128, 0.25);
-  }
-  .repo-media img {
-    max-width: 100%;
-    max-height: 100%;
-    object-fit: contain;
-  }
-  .repo-body {
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-    padding: 0.7rem 0.85rem 0.85rem;
-  }
-  .repo-title {
-    margin: 0 0 0.35rem;
-    font-size: 1rem;
-  }
-  .repo-desc {
-    font-size: 0.8rem;
-    line-height: 1.45;
-    margin: 0 0 0.6rem;
-  }
-  .repo-refs {
-    font-size: 0.75rem;
-    line-height: 1.45;
-    border-left: 3px solid rgba(128, 128, 128, 0.4);
-    padding-left: 0.7rem;
-    margin-bottom: 0.7rem;
-    max-height: 92px;
-    overflow-y: auto;
-  }
-  .repo-refs-label {
-    display: block;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    font-size: 0.68rem;
-    opacity: 0.75;
-    margin-bottom: 0.25rem;
-  }
-  .repo-refs ul {
-    margin: 0;
-    padding-left: 1rem;
-  }
-  .repo-refs li {
-    margin-bottom: 0.4rem;
-  }
-  .repo-authors {
-    opacity: 0.75;
-  }
-  .repo-credit {
-    font-size: 0.68rem;
-    opacity: 0.6;
-    margin: 0 0 0.5rem;
-  }
-  .repo-link {
-    margin-top: auto;
-    align-self: flex-start;
-    font-size: 0.8rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    padding: 0.35rem 0.8rem;
-    border: 1px solid rgba(128, 128, 128, 0.5);
-    border-radius: 6px;
-    text-decoration: none;
-  }
-</style>

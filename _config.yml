@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Iliass Khoutaibi"
 title_separator          : "-"
 name                     : &name "Iliass Khoutaibi"
-description              : &description "Personal website of Iliass Khoutaibi, engineering student at Télécom Paris and MVA master's student at ENS Paris-Saclay."
+description              : &description "Personal website of Iliass Khoutaibi, Research Scientist Intern at Meta FAIR, working on representation learning, generative models, and robotics."
 url                      : https://khoutaibi.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,11 +26,11 @@ author:
   avatar           : "profile.jpg"
   name             : "Iliass Khoutaibi"
   pronouns         : # example: "she/her"
-  bio              : "MVA master's student at ENS Paris-Saclay, engineering student at Télécom Paris"
+  bio              : "Research Scientist Intern at Meta FAIR"
   location         : "Paris, France"
-  employer         : "Télécom Paris / ENS Paris-Saclay"
+  employer         : "Meta FAIR"
   uri              : # URL
-  email            : "iliass.khoutaibi@telecom-paris.fr"
+  email            : "khoutaibi.iliass@gmail.com"
 
   # Academic websites
   academia         : # URL

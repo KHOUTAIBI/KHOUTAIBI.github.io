@@ -1,141 +1,64 @@
 ---
+layout: home
 permalink: /
-title: "My journey"
-author_profile: true
+title: "Iliass Khoutaibi"
 redirect_from:
   - /about/
   - /about.html
+  - /publications/
+  - /cv/
+  - /resume
 ---
+<p class="lead" id="about">I work on machine learning, with a focus on representation learning, generative models, and robotics.</p>
+<p>I am a Research Scientist Intern at Meta FAIR in Paris. Previously, I was a visiting research intern at Harvard University, in the Harvard AI and Robotics Lab.</p>
+<p>I hold an engineering degree from Télécom Paris and the MVA master's in machine learning and computer vision from ENS Paris-Saclay.</p>
 
-<div class="journey">
-  <div class="journey-item">
-    <div class="journey-logo">
-      <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
-    </div>
-    <div class="journey-body">
-      <span class="journey-date">2021 - 2023</span>
-      <h3 class="journey-title">Bachelor of Science</h3>
-      <p class="journey-desc">Undergraduate program - Marrakech / Rabat, Morocco</p>
-    </div>
-  </div>
+<h2 id="journey">My journey</h2>
+<ul class="journey">
+  <li>
+    <span class="logo" aria-hidden="true"><i class="fa-brands fa-meta"></i></span>
+    <div><strong>Meta FAIR</strong><br>Research Scientist Intern, Fundamental AI Research - Paris, France</div>
+    <span class="date">Nov 2026 - present</span>
+  </li>
+  <li>
+    <span class="logo" aria-hidden="true"><img src="/images/logos/harvard.svg" alt=""></span>
+    <div><strong>Harvard AI &amp; Robotics Lab</strong><br>Visiting Research Intern, Harvard University - Cambridge, MA</div>
+    <span class="date">Apr 2026 - Oct 2026</span>
+  </li>
+  <li>
+    <span class="logo" aria-hidden="true"><img src="/images/logos/mva.jpg" alt=""></span>
+    <div><strong>Master MVA, ENS Paris-Saclay</strong><br>Mathématiques, Vision, Apprentissage: research master's (M2) in machine learning and computer vision</div>
+    <span class="date">2025 - 2026</span>
+  </li>
+  <li>
+    <span class="logo" aria-hidden="true"><img src="/images/logos/telecom-paris.png" alt=""></span>
+    <div><strong>Télécom Paris</strong><br>Diplôme d'Ingénieur - Palaiseau, France</div>
+    <span class="date">2023 - 2026</span>
+  </li>
+  <li>
+    <span class="logo" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></span>
+    <div><strong>Bachelor of Science</strong><br>Undergraduate program - Marrakech / Rabat, Morocco</div>
+    <span class="date">2021 - 2023</span>
+  </li>
+</ul>
 
-  <div class="journey-item">
-    <div class="journey-logo">
-      <img src="/images/logos/telecom-paris.png" alt="Télécom Paris" />
-    </div>
-    <div class="journey-body">
-      <span class="journey-date">2023 - 2026</span>
-      <h3 class="journey-title">Télécom Paris</h3>
-      <p class="journey-desc">Diplôme d'Ingénieur - Palaiseau, France</p>
-    </div>
-  </div>
-
-  <div class="journey-item">
-    <div class="journey-logo">
-      <img src="/images/logos/mva.jpg" alt="Master MVA" />
-    </div>
-    <div class="journey-body">
-      <span class="journey-date">2025 - 2026</span>
-      <h3 class="journey-title">Master MVA - Mathématiques, Vision, Apprentissage</h3>
-      <p class="journey-desc">Research master's (M2) in machine learning and computer vision</p>
-      <img class="journey-sublogo" src="/images/logos/ens-paris-saclay.png" alt="ENS Paris-Saclay" />
-    </div>
-  </div>
-
-  <div class="journey-item">
-    <div class="journey-logo">
-      <img src="/images/logos/harvard.svg" alt="Harvard University" />
-    </div>
-    <div class="journey-body">
-      <span class="journey-date">April 2026 - October 2026</span>
-      <h3 class="journey-title">Harvard AI &amp; Robotics Lab</h3>
-      <p class="journey-desc">Visiting Research Intern - Cambridge, MA</p>
-    </div>
-  </div>
-
-  <div class="journey-item">
-    <div class="journey-logo">
-      <i class="fa-brands fa-meta" aria-hidden="true" style="color: #0866FF; font-size: 1.9rem;"></i>
-    </div>
-    <div class="journey-body">
-      <span class="journey-date">November 2026 - Present</span>
-      <h3 class="journey-title">Meta FAIR</h3>
-      <p class="journey-desc">Fundamental AI Research - Paris, France</p>
-    </div>
-  </div>
-</div>
-
-<style>
-  .journey {
-    position: relative;
-    margin: 1.5rem 0 1rem;
-  }
-  .journey::before {
-    content: "";
-    position: absolute;
-    left: 31px;
-    top: 8px;
-    bottom: 8px;
-    width: 2px;
-    background: rgba(128, 128, 128, 0.4);
-  }
-  .journey-item {
-    position: relative;
-    display: flex;
-    align-items: flex-start;
-    gap: 1.1rem;
-    padding-bottom: 2rem;
-  }
-  .journey-item:last-child {
-    padding-bottom: 0;
-  }
-  .journey-logo {
-    flex: 0 0 64px;
-    height: 64px;
-    background: #fff;
-    border: 1px solid rgba(128, 128, 128, 0.45);
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-    z-index: 1;
-  }
-  .journey-logo img {
-    max-width: 44px;
-    max-height: 44px;
-    object-fit: contain;
-  }
-  .journey-logo i {
-    font-size: 1.5rem;
-    color: #333;
-  }
-  .journey-date {
-    display: inline-block;
-    font-size: 0.75rem;
-    font-weight: 600;
-    letter-spacing: 0.03em;
-    padding: 0.1rem 0.55rem;
-    border-radius: 999px;
-    background: rgba(128, 128, 128, 0.2);
-    margin-bottom: 0.25rem;
-  }
-  .journey-title {
-    font-size: 1.05rem;
-    font-weight: 600;
-    margin: 0.15rem 0 0.2rem;
-  }
-  .journey-desc {
-    margin: 0;
-    font-size: 0.9rem;
-    opacity: 0.85;
-  }
-  .journey-sublogo {
-    display: block;
-    height: 22px;
-    margin-top: 0.5rem;
-    background: #fff;
-    border-radius: 4px;
-    padding: 2px 6px;
-  }
-</style>
+<h2 id="publications">Publications</h2>
+{% assign publications = site.publications | sort: "date" | reverse %}
+{% for pub in publications %}
+<article class="entry">
+  <h3><a href="{{ pub.link }}">{{ pub.title }}</a></h3>
+  <p class="meta">{{ pub.authors }}</p>
+  <p class="meta">{{ pub.venue }}{% if pub.status %} &middot; {{ pub.status }}{% endif %} &middot; <a href="{{ pub.paperurl }}">PDF</a></p>
+</article>
+{% endfor %}
+<article class="entry">
+  <h3>CCMR: Conditional Cross-Modal Reasoning</h3>
+  <p>A vision-language reasoning framework in which a textual condition decides which visual facts may support the answer. The model first selects the permitted evidence, then computes the answer only from it.</p>
+  <p class="meta">Submitted to CVPR 2027 (under review)</p>
+</article>
+<article class="entry">
+  <h3>MultipathSurv</h3>
+  <p>A lightweight continuous-time survival head for multimodal LLMs and deep learning models that pools latent risk pathways without subtype labels.</p>
+  <p class="meta">Submitted to Nature Machine Intelligence (under review)</p>
+</article>
+<p class="meta">See also my <a href="{{ site.author.googlescholar }}">Google Scholar profile</a>.</p>

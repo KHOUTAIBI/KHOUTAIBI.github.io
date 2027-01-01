@@ -1,0 +1,93 @@
+/* Single-column academic homepage. Light by default, dark when the system asks for it. */
+:root {
+  --bg: #fff;
+  --text: #2a2f36;
+  --muted: #5b6470;
+  --heading: #14243a;
+  --accent: #1d5a9e;
+  --line: #dfe4ea;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f141b;
+    --text: #d3d9e0;
+    --muted: #97a1ad;
+    --heading: #f0f3f7;
+    --accent: #7db2ec;
+    --line: #2a323d;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16.5px/1.62 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+img { max-width: 100%; }
+h1, h2, h3 { color: var(--heading); line-height: 1.25; }
+h1 a { color: inherit; }
+.page { max-width: 900px; margin: 0 auto; padding: 0 28px; }
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 12px; top: 12px; background: var(--bg); padding: 8px 12px; }
+
+.profile { display: flex; align-items: center; gap: 28px; padding: 44px 0 30px; }
+.profile img { flex: none; border-radius: 8px; }
+.profile h1 { margin: 0 0 6px; font-size: 34px; letter-spacing: -0.02em; }
+.role { margin: 0 0 12px; }
+.role span { display: block; color: var(--muted); }
+.links, .nav { display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 0; padding: 0; list-style: none; font-weight: 600; font-size: 15px; }
+.nav { border: solid var(--line); border-width: 1px 0; padding: 11px 0; }
+.nav a { color: var(--muted); }
+.nav a:hover { color: var(--accent); }
+
+main { padding: 32px 0 40px; }
+main h2 { margin: 46px 0 14px; font-size: 24px; letter-spacing: -0.01em; scroll-margin-top: 16px; }
+main > :first-child { margin-top: 0; }
+main p { margin: 0 0 14px; }
+.lead { color: var(--heading); font-size: 20px; font-weight: 600; line-height: 1.45; }
+
+.journey { margin: 0; padding: 0; list-style: none; }
+.journey li { display: grid; grid-template-columns: 44px 1fr auto; gap: 16px; align-items: center; padding: 9px 0; line-height: 1.45; }
+.journey strong { color: var(--heading); }
+.logo { width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; background: #fff; border: 1px solid var(--line); border-radius: 8px; color: #14243a; font-size: 20px; }
+.logo img { max-width: 34px; max-height: 34px; }
+.logo .fa-meta { color: #0866ff; }
+.date { color: var(--muted); font-size: 14.5px; }
+
+.entry { padding: 2px 0 10px; }
+.entry h3 { margin: 0 0 3px; font-size: 17.5px; }
+.entry p { margin: 0 0 4px; }
+.meta { color: var(--muted); font-size: 14.5px; }
+
+.repo-card { display: grid; grid-template-columns: 220px 1fr; gap: 24px; align-items: center; border-bottom: 1px solid var(--line); padding: 22px 0; }
+.repo-card:last-child { border-bottom: 0; }
+.repo-media { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 4px; }
+.repo-media img { display: block; width: 100%; max-height: 190px; object-fit: contain; border-radius: 5px; }
+.repo-title { margin: 0 0 4px; font-size: 17.5px; }
+.repo-desc { margin: 0 0 8px; font-size: 15.5px; }
+.repo-refs, .repo-credit { color: var(--muted); font-size: 13.5px; line-height: 1.5; }
+.repo-refs-label { font-weight: 700; }
+.repo-refs ul { margin: 2px 0 8px; padding-left: 18px; }
+.repo-credit { margin: 0 0 6px; }
+.repo-link { font-size: 15px; font-weight: 600; }
+
+main li { margin: 3px 0; }
+main ul ul { margin: 4px 0 12px; }
+
+footer { border-top: 1px solid var(--line); padding: 18px 0 32px; color: var(--muted); font-size: 14px; }
+
+@media (max-width: 660px) {
+  .page { padding: 0 20px; }
+  .profile { gap: 18px; padding-top: 28px; align-items: flex-start; }
+  .profile img { width: 92px; height: 92px; }
+  .profile h1 { font-size: 27px; }
+  .journey li { grid-template-columns: 44px 1fr; }
+  .date { grid-column: 2; margin-top: -12px; }
+  .repo-card { grid-template-columns: 1fr; gap: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
